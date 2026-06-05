@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MEDICHECK</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+background:#f4f7fa;
+color:#333;
+}
+
+header{
+background:#0d6efd;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+nav{
+background:#084298;
+padding:10px;
+text-align:center;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:15px;
+font-weight:bold;
+}
+
+section{
+padding:40px;
+max-width:1000px;
+margin:auto;
+}
+
+h2{
+color:#0d6efd;
+margin-bottom:15px;
+}
+
+.hero{
+text-align:center;
+padding:80px 20px;
+background:linear-gradient(to right,#0d6efd,#4dabf7);
+color:white;
+}
+
+.card{
+background:white;
+padding:20px;
+margin-top:20px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,.1);
+}
+
+footer{
+background:#084298;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:30px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>MEDICHECK</h1>
+<p>Orientación Médica Inteligente con IA</p>
+</header>
+
+<nav>
+<a href="#inicio">Inicio</a>
+<a href="#problema">Problema</a>
+<a href="#objetivos">Objetivos</a>
+<a href="#beneficios">Beneficios</a>
+<a href="#encuesta">Encuesta</a>
+</nav>
+
+<section id="inicio" class="hero">
+<h2>Bienvenido a MEDICHECK</h2>
+<p>
+Sistema basado en Inteligencia Artificial diseñado para proporcionar
+orientación médica preliminar de forma rápida, accesible y confiable.
+</p>
+</section>
+
+<section>
+<div class="card">
+<h2>¿Qué es MEDICHECK?</h2>
+<p>
+MEDICHECK es una plataforma que analiza síntomas, antecedentes y
+condiciones de salud para brindar recomendaciones preliminares,
+ayudando a los usuarios a tomar mejores decisiones sobre su bienestar.
+</p>
+</div>
+</section>
+
+<section id="problema">
+<div class="card">
+<h2>Problemática</h2>
+<p>
+Muchas personas enfrentan largas esperas en hospitales y clínicas.
+Además, existen limitaciones económicas, de tiempo y distancia que
+dificultan el acceso a la atención médica.
+</p>
+</div>
+</section>
+
+<section id="objetivos">
+<div class="card">
+<h2>Objetivos</h2>
+
+<ul>
+<li>Brindar orientación médica inicial.</li>
+<li>Facilitar el acceso a información médica confiable.</li>
+<li>Reducir tiempos de espera.</li>
+<li>Promover la prevención y el autocuidado.</li>
+<li>Apoyar a comunidades con acceso limitado a servicios médicos.</li>
+</ul>
+
+</div>
+</section>
+
+<section id="beneficios">
+<div class="card">
+<h2>Beneficios</h2>
+
+<ul>
+<li>Disponible 24/7.</li>
+<li>Acceso desde cualquier lugar.</li>
+<li>Orientación rápida.</li>
+<li>Promueve hábitos saludables.</li>
+<li>Complementa la atención médica profesional.</li>
+</ul>
+
+</div>
+</section>
+
+<section id="encuesta">
+<div class="card">
+<h2>Resultados de Encuesta</h2>
+
+<p>73% considera útil una orientación médica rápida.</p>
+<p>70% ha tenido síntomas y no pudo acudir al médico inmediatamente.</p>
+<p>48% considera importante tener acceso a orientación médica las 24 horas.</p>
+<p>46% cree que la IA puede ayudar en orientación médica básica.</p>
+
+</div>
+</section>
+
+<footer>
+<h3>MEDICHECK © 2026</h3>
+<p>Tecnología e Inteligencia Artificial para mejorar el acceso a la salud.</p>
+</footer>
+
+</body>
+</html>
